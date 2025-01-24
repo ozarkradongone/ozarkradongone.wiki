@@ -1,6 +1,6 @@
 _**However, the threat can still be eliminated by testing. It means making yourself aware, continuously testing, and reacting quickly if necessary to maintain your home as a bastion of security. A regular series of Radon inspections in Springfield, MO, quickly locates possible risks before they severely threaten your health. You can work together to ensure optimal health and safety for our household and its members. When was the last time you did a radon test in the house? It is a simple yet crucial step to ensure the environment in which you live is safe.**_
 
-https://static.wixstatic.com/media/76751ad539344a41a9950d2ee585e350.jpg/v1/fill/w_1356,h_660,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/76751ad539344a41a9950d2ee585e350.jpg
+![image](https://github.com/user-attachments/assets/5fc04f3a-dc42-497e-9c34-55945ec5b7c7)
 
 It is a radioactive, odorless, and colorless gas that forms naturally from the dissolving and decaying of uranium in water, soil, and rock. This gas also gets into a house through tiny cracks or holes around the pipes, siphoning off alarming amounts of substance that could threaten public health. The second leading cause of lung cancer arises from long-term exposure to higher radon levels and demands [**awareness and mitigation for homeowners**](https://www.ozarkradongone.com/).
  
