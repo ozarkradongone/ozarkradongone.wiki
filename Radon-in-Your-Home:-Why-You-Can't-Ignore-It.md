@@ -11,35 +11,46 @@ Radon is an odorless, tasteless, and invisible gas that naturally occurs from th
 It penetrates through cracked foundations, construction joints, or openings around pipes for electricity, water and gas. Hazardous levels often persist in basements or other inadequately ventilated spaces. [Radon be gone](https://www.ozarkradongone.com/) rings an attractive promise, but neglect kills.
 
 **Some General Areas to Pay Attention**-
-•	Openings beneath the slab of your basement
-•	Creeps under the walls where the electricity or plumbing exist
-•	Areas along walls, hollowed behind which can become hidden avenues
-•	By drains and sumps
+
+* Openings beneath the slab of your basement
+
+* Creeps under the walls where the electricity or plumbing exist
+
+* Areas along walls, hollowed behind which can become hidden avenues
+
+* By drains and sumps
 
 **Health Effects of Exposure to Radon**
 
 This can lead to damage of lung tissue, therefore placing a person on the risk side of lung cancer. Reports from EPA state that 21,000 deaths annually in the United States occur due to radon-induced lung cancer. This is a very terrible statistic, but it can be prevented by checking and removing the radon in one's house.
 
 **Who is Most Vulnerable**?
-•	People who smoke who stay indoors.
-•	The longer time a person stays indoors.
-•	The one who is ignorant of the state of radon in the location where his/her home is built.
+
+* People who smoke who stay indoors.
+
+* The longer time a person stays indoors.
+
+* The one who is ignorant of the state of radon in the location where his/her home is built.
 
 **Signs That Your House Has Radon Issues**
 
 Radon exists without your notice; it has no visible features neither its odor, but these might make radon present in your house.
-•	Those built on the areas rich with uranium soils.
-•	Houses which do not have fresh air circulating around.
-•	A foundation which was set ages ago
+	
+* Those built on the areas rich with uranium soils.
+
+* Houses which do not have fresh air circulating around.
+
+* A foundation which was set ages ago
 
 **How to Test for Radon**
 
 [Testing for Radon](https://www.ozarkradongone.com/radon-testing-and-mitigation-springfield-mo) is the very first step in ensuring you have a safe house. You have a choice from one of the above options, although to be perfectly sure, a professional would always be the recommended one.
 
-Radon Tests Type
+**Radon Tests Type**
 
-•	Short-Term Tests: it will take about 2-7 days
-•	Long-Term Tests: this takes an average time for 90+ days to ensure the degree thus providing you with the right average.
+* Short-Term Tests: it will take about 2-7 days
+
+* Long-Term Tests: this takes an average time for 90+ days to ensure the degree thus providing you with the right average.
 
 **Radon Testing and Elimination: The Answer**
 
@@ -47,9 +58,11 @@ If your levels of radon are above 4 pCi/L, according to the levels recommended, 
 
 **Techniques for Reducing Radon**
 
-•	Sub-slab depressurization
-•	Sealing cracks of foundations
-•	Improving house air ventilation
+* Sub-slab depressurization
+
+* Sealing cracks of foundations
+
+* Improving house air ventilation
 
 **Conclusion**
 
