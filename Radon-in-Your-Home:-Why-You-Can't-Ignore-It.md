@@ -8,7 +8,7 @@ Radon is an odorless, tasteless, and invisible gas that naturally occurs from th
 
 **How Does Radon Enter Your Home**?
 
-It penetrates through cracked foundations, construction joints, or openings around pipes for electricity, water and gas. Hazardous levels often persist in basements or other inadequately ventilated spaces. [Radon be gone](https://www.ozarkradongone.com/) rings an attractive promise, but neglect kills.
+It penetrates through cracked foundations, construction joints, or openings around pipes for electricity, water and gas. Hazardous levels often persist in basements or other inadequately ventilated spaces. [**Radon be gone**](https://www.ozarkradongone.com/) rings an attractive promise, but neglect kills.
 
 **Some General Areas to Pay Attention**-
 
@@ -44,7 +44,7 @@ Radon exists without your notice; it has no visible features neither its odor, b
 
 **How to Test for Radon**
 
-[Testing for Radon](https://www.ozarkradongone.com/radon-testing-and-mitigation-springfield-mo) is the very first step in ensuring you have a safe house. You have a choice from one of the above options, although to be perfectly sure, a professional would always be the recommended one.
+[**Testing for Radon**](https://www.ozarkradongone.com/radon-testing-and-mitigation-springfield-mo) is the very first step in ensuring you have a safe house. You have a choice from one of the above options, although to be perfectly sure, a professional would always be the recommended one.
 
 **Radon Tests Type**
 
